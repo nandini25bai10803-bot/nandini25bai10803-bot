@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Nandini Singh 
 
-<!--
-**nandini25bai10803-bot/nandini25bai10803-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ B.Tech CSE (AI & ML) Student  
+ VIT Bhopal University  
+ Expected Graduation: 2029 
 
-Here are some ideas to get you started:
+ I am passionate about AI, Machine Learning, and building real-world tech projects.  
+ Currently learning Java, Python, and exploring AI concepts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Goals:
+- Improve coding skills
+- Build AI/ML projects
+- Contribute to open source
